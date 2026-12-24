@@ -1,0 +1,513 @@
+PASS pi(10)=4 known 4
+PASS pi(100)=25 known 25
+PASS pi(1000)=168 known 168
+PASS pi(10000)=1229 known 1229
+PASS pi(100000)=9592 known 9592
+PASS pi(1000000)=78498 known 78498
+PASS pi(10000000)=664579 known 664579
+PASS pi(100000000)=5761455 known 5761455
+PASS pi(1000000000)=50847534 known 50847534
+PASS pi(10000000000)=455052511 known 455052511
+PASS pi(100000000000)=4118054813 known 4118054813
+PASS summary present
+PASS pi(X)=4118054813
+PASS first CPAP-3 start 3 == A006560 3
+PASS windows[3]=89648445 consistent with maximal counts (89648445)
+PASS first CPAP-4 start 251 == A006560 251
+PASS windows[4]=3941664 consistent with maximal counts (3941664)
+PASS first CPAP-5 start 9843019 == A006560 9843019
+PASS windows[5]=10847 consistent with maximal counts (10847)
+PASS first CPAP-6 start 121174811 == A006560 121174811
+PASS windows[6]=239 consistent with maximal counts (239)
+PASS windows[7]=0 consistent with maximal counts (0)
+PASS windows[8]=0 consistent with maximal counts (0)
+PASS windows[9]=0 consistent with maximal counts (0)
+PASS windows[10]=0 consistent with maximal counts (0)
+PASS best=6 consistent
+PASS CPAP6PLUS lines 239 == 239
+PASS CPAP-6 start=121174811 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=1128318991 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=2201579179 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=2715239543 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=2840465567 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=3510848161 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=3688067693 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=3893783651 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=5089850089 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=5825680093 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=6649068043 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=6778294049 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=7064865859 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=7912975891 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=8099786711 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=9010802341 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=9327115723 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=9491161423 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=9544001791 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=10101930253 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=10523406343 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=13193702321 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=13343904191 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=13696222633 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=13814960791 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=14270167963 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=14417987803 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=14785488167 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=15015589423 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=15107682347 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=15190575311 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=15954967387 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=16355858549 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=16397510873 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=16860841447 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=16977684523 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=18229994813 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=19198207247 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=19632877931 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=19939382171 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=19969756529 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=20340679067 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=20624258069 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=20704857203 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=21606081947 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=21942140327 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=22655907689 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=22668740803 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=22871565439 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=23078268971 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=24133414027 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=24285733271 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=25452376273 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=25516713623 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=25533712129 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=25711162493 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=25845216427 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=26077317023 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=26096443039 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=27377538113 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=27705831001 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=28433266787 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=28524113557 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=28589927473 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=29004438311 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=29176895687 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=29551076389 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=29607445051 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=29697334487 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=30663283373 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=31075512701 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=31385634373 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=31611804947 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=34482174547 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=34490811791 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=35613704947 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=35779139447 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=37010936671 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=37211873519 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=37537789739 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=37562283943 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=37626325571 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=37660045607 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=38023061603 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=38664114029 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=39079285681 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=39421901521 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=40367270071 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=40693734881 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=41077455547 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=41705115391 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=43215328697 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=43655560489 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=43862523119 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=43878668143 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=44196120509 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=45194847791 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=45321778427 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=46006843591 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=47023892827 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=47415377039 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=47428196251 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=48235506811 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=48341742577 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=48732936191 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=49697365153 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=49899905491 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=50223008453 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=51097407979 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=51260289019 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=51524014159 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=52362381983 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=52397429317 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=52564342679 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=52781644099 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=53191868039 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=53513740807 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=53514693157 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=53902050617 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=53942296319 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=54112157843 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=54186816133 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=55157908423 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=55182788201 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=55315106261 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=55542356011 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=55850357411 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=55952708303 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=56441073229 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=56488396183 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=56826607763 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=58353520367 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=58762211741 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=58807389181 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=59055426971 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=59323589047 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=59395508083 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=59518435643 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=59699836723 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=60014315209 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=60319867099 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=60521788511 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=60571400801 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=63318867719 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=63330976543 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=63399016501 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=63887535637 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=64107497393 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=64182969979 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=64346827561 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=64852652993 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=64854182717 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=64930013381 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=65526355603 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=65607399181 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=65699099573 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=65894084797 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=66266424457 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=66306357259 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=66562666571 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=67204937893 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=67466739251 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=68256058873 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=68299107697 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=68771213513 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=68843678339 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=68914748723 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=69385686463 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=70731413167 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=71071122047 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=71219836921 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=72622356823 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=72631417679 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=73505265283 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=74002875977 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=75159871607 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=75190971179 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=75349139483 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=75638624077 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=75840843493 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=76298094581 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=76909714933 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=77028613573 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=77063732671 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=77086359709 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=77220840517 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=77660567707 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=77895447373 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=78417854237 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=78712829197 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=79071760567 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=79256189231 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=80480768293 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=80793486881 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=80806055437 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=81120743153 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=81692882707 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=81886974017 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=82149125473 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=82548317959 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=82762243489 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=83174507341 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=83904447041 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=84366808759 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=84380624729 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=84697452163 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=84849503741 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=85744299349 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=86530670893 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=86921347697 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=87111161279 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=87334358141 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=87797406517 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=87887156989 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=87969590711 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=88596346981 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=89051153627 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=89482269403 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=89485651873 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=89952008813 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=91349177831 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=92157377839 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=92428472537 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=92892934969 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=93460293649 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=93608096521 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=93886329259 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=94381622351 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=95057227099 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=96563070053 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=97230135221 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=97294450381 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=97471441699 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=98264395861 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=98350128403 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=98823150043 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=99097428047 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=99682312669 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS CPAP-6 start=99981755323 gap=30 consecutive primes verified
+PASS   gap 30 divisible by 30 (necessary for k>=5, start>5)
+PASS python recount pi(1e7)=664579
+PASS python recount to 1e7 matches census.c windows+gaphash
+python recount 1e7 windows={3: 21837, 4: 1569, 5: 1, 6: 0, 7: 0, 8: 0, 9: 0, 10: 0} maximal={3: 18700, 4: 1567, 5: 1, 6: 0, 7: 0, 8: 0, 9: 0, 10: 0} gaphash=67644fa7d99493a6
+PASS negative: 3,7,11 not CPAP-3 (5 intervenes)
+PASS negative: shifted CPAP-6 start rejected
+PASS positive: known CPAP-6 accepted
+PASS MR controls (561 composite)
+ALL CHECKS PASS

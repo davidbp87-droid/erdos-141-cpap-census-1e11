@@ -1,0 +1,20 @@
+X=1000000000
+CHECKPOINT 10 pi=4
+CHECKPOINT 100 pi=25
+CHECKPOINT 1000 pi=168
+CHECKPOINT 10000 pi=1229
+CHECKPOINT 100000 pi=9592
+CHECKPOINT 1000000 pi=78498
+CHECKPOINT 10000000 pi=664579
+CHECKPOINT 100000000 pi=5761455
+CPAP6PLUS len=6 start=121174811 gap=30 end=121174961
+CHECKPOINT 1000000000 pi=50847534
+SUMMARY X=1000000000 pi=50847534 best=6 gaphash=8a38c5da371d8607
+CPAP k=3 windows=1328401 maximal=1184224 first_start=3
+CPAP k=4 windows=72131 maximal=71962 first_start=251
+CPAP k=5 windows=85 maximal=83 first_start=9843019
+CPAP k=6 windows=1 maximal=1 first_start=121174811
+CPAP k=7 windows=0 maximal=0 first_start=0
+CPAP k=8 windows=0 maximal=0 first_start=0
+CPAP k=9 windows=0 maximal=0 first_start=0
+CPAP k=10 windows=0 maximal=0 first_start=0
